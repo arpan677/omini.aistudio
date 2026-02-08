@@ -1,0 +1,7 @@
+{
+  "name": "OmniStudy AI",
+  "description": "A comprehensive AI-powered study assistant featuring structured study planners, thinking-enabled tutoring, live voice interaction, and real-time search grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
